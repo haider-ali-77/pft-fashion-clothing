@@ -1,0 +1,8 @@
+uvicorn
+python-multipart
+certifi==2021.10.8
+starlette==0.16.0
+fastapi==0.70.1
+pydantic==1.8.2
+anyio==3.4.0
+sniffio==1.2.0
